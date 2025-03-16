@@ -21,6 +21,10 @@ This mod is a compilation of additions and changes for the Minecraft Server.
 ### Are you Bored Yet?
 ![Bored](https://github.com/user-attachments/assets/8abbad23-49a4-4598-a4f3-f204bab094ce)
 
+### Without the Communist Party, There Would be No New China!
+
+![New China](https://github.com/user-attachments/assets/5eb40611-fd19-4cbf-8e45-cebadd2a97b9)
+
 ### Party of Your Lifetime
 ![Party of your Lifetime](https://github.com/user-attachments/assets/d67c3a2f-2ccb-4bb4-96a8-89f7dac917bd)
 

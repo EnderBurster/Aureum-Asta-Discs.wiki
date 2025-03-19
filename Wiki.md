@@ -128,6 +128,7 @@ Being the counterpart to Resistance, players will suffer increased damage while 
 ![vulnerability](https://github.com/user-attachments/assets/7a053910-8a94-4c66-89b6-cef71fa80330)
 
 ![crimson_poison_dart_frog_bowl](https://github.com/user-attachments/assets/9f53b5c1-857d-4f97-91da-a9a634ea30d5) **Crimson**
+
 Crimson Poison Dart Frogs give the Torpor effect for 30 seconds.
 
 ### Torpor 
